@@ -1,0 +1,4 @@
+1. Where to use while and where to use for loop
+2. Difference between break and continue
+-> continue skips the iteration
+-> breaks means to exit the loop right then

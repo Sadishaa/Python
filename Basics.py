@@ -1,6 +1,10 @@
 #Python Baiscs
 # %%
 # String functions
+#User input takes in string, you need to convert using int(input())
+
+print("a", end="")
+print("b", end="")
 
 course = "Sadisha Sasneha"
 
@@ -234,6 +238,10 @@ while number >0:
       number //=2
       
 
+while(i<6):
+      print(i)
+      i+=1
+
 # %%  
 command =" "
 while command.title() != "Stop":
@@ -248,27 +256,3 @@ for num in range (1, 50):
             print(num)
 
 
-
-# %%
-print("FUNCTIONS !!!")
-def greet(f, n):  #f, n are parameters
-      print(f"My first function with {f} {n}")
-      
-greet("Sadisha", "Sasneha")  #Call the function by passing arguments
-
-
-
-
-# %%
-print("FUNCTIONS !!!")
-
-def greet(f, n):   # parameters
-    print(f"My first function with {f} {n}")
-
-# Taking input
-firstname = input("Firstname: ")
-lastname = input("Lastname: ")
-
-# Calling function with arguments
-greet(firstname, lastname)
-print("All functions return none by default unless specifically made to return")
