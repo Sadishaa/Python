@@ -256,3 +256,21 @@ for num in range (1, 50):
             print(num)
 
 
+# %%
+
+#================================
+#LAMBDA FUNCTIONS : Mini functions usually used as arguments for higher order functions like map, filter, reduce.
+#Actually use when you want oneliner
+#==========================
+
+# def double(x):
+#     return x*2
+
+
+def appl(function1, value):  
+      return 6 + function1(value) 
+print(appl(lambda x: x*x*x, 2)) #function passed as arguments
+
+double = lambda x: x*2  # x leta hai and x*2 deta hai
+avg = lambda x, y: (x+y/2)
+print(double(5), avg(5,11))

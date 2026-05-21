@@ -2,3 +2,6 @@
 2. Difference between break and continue
 -> continue skips the iteration
 -> breaks means to exit the loop right then
+3. Diff between is and ==
+-> is compares exact location of object in mem or the identity of the objects
+-> == compares vales of the operands
